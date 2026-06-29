@@ -63,3 +63,5 @@ Portfolio tracker
 Login system
 Sentiment analysis from news
 Faster AI streaming responses
+## 🌐 Live Demo
+https://investment-agent-eta.vercel.app/
